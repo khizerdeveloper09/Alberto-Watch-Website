@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Collection - Alberto Watch Company</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg main-nav sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="IMAGES/logo.png" alt="Alberto Logo" class="logo-img me-2">
+                <span class="brand-text">Alberto
+                    <small>Watch Company</small>
+                </span>
+            </a>
+            <a class="navbar-brand d-flex align-items-center" href="index.html"></a>
+<!-- START: Visitor count -->
+            <span class="visitor-badge ms-auto me-2">Visitors: <span id="count">0</span></span>
+<!-- END: Visitor count -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">Collection</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="collection.html#vintage">Vintage</a></li>
+                            <li><a class="dropdown-item" href="collection.html#luxury">Luxury</a></li>
+                            <li><a class="dropdown-item" href="collection.html#smart">Smart</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Brands</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="products.html#rolex">Rolex</a></li>
+                            <li><a class="dropdown-item" href="products.html#tissot">Tissot</a></li>
+                            <li><a class="dropdown-item" href="products.html#zero">Zero Lifestyle</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="technology.html">Technology</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="support.html">Support</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- PAGE HEADING -->
+    <div class="container text-center py-4">
+        <h1>Our Collection</h1>
+        <p>Explore Our Watch Categories</p>
+    </div>
+<!-- WATCH DETAILS MODAL START -->
+<div class="modal fade" id="watchModal" tabindex="-1" aria-labelledby="watchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="watchModalLabel">Watch Name</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+                <div class="row align-items-center">
+                    <div class="col-md-5 text-center">
+                        <img id="modalImg" src="" class="img-fluid rounded" alt="Watch">
+                    </div>
+                    <div class="col-md-7">
+                        <h4 id="modalName"></h4>
+                        <h5 class="text-warning" id="modalPrice"></h5>
+                        <p id="modalDesc"></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-dark">Confirm Add to Cart</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- WATCH DETAILS MODAL END -->
+
+<!-- LUXURY WATCHES -->
+    <section class="container mb-5" id="luxury">
+        <h2>Luxury Watches</h2>
+        <p>Premium Quality. Timeless Class.</p>
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3">
+            <div class="col">
+                <div class="card watch-card h-100">
+                    <img src="./IMAGES/luxury-1.jpg" class="product-img" alt="Luxury Watch">
+                    <div class="card-body text-center">
+                        <h6>Royal Classic</h6>
+                        <p>PKR 125,000</p>
+                        <button class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#watchModal" data-name="Royal Classic" data-price="PKR 125,000" data-img="./IMAGES/luxury-1.jpg" data-desc="Stainless steel case, leather strap, water resistant, 1 year warranty.">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card watch-card h-100">
+                    <img src="IMAGES/luxury-2.jpg" class="product-img" alt="Luxury Watch">
+                    <div class="card-body text-center">
+                        <h6>Silver Elite</h6>
+                        <p>PKR 145,000</p>
+                        <button class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#watchModal" data-name="Silver Elite" data-price="PKR 145,000" data-img="./IMAGES/luxury-2.jpg" data-desc="Stainless steel case, elegant silver design, water resistant, 1 year warranty.">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card watch-card h-100">
+                    <img src="IMAGES/luxury-3.jpg" class="product-img" alt="Luxury Watch">
+                    <div class="card-body text-center">
+                        <h6>Golden Time</h6>
+                        <p>PKR 160,000</p>
+                        <button class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#watchModal" data-name="Golden Time" data-price="PKR 160,000" data-img="./IMAGES/luxury-3.jpg" data-desc="Elegant golden design, premium finish, water resistant, 1 year warranty.">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+<div class="col">
+    <div class="card watch-card h-100">
+        <img src="./IMAGES/Rose Gold Skeleton.jpg" class="product-img" alt="Luxury Watch">
+        <div class="card-body text-center">
+            <h6>Rose Gold Skeleton</h6>
+            <p>PKR 135,000</p>
+            <button class="btn btn-dark btn-sm"
+                data-bs-toggle="modal"
+                data-bs-target="#watchModal"
+                data-name="Rose Gold Skeleton"
+                data-price="PKR 135,000"
+                data-img="./IMAGES/Rose Gold Skeleton.jpg"
+                data-desc="Stainless steel case, leather strap, water resistant, 1 year warranty.">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="col">
+    <div class="card watch-card h-100">
+        <img src="./IMAGES/Green Dial Silver.jpg" class="product-img" alt="Luxury Watch">
+        <div class="card-body text-center">
+            <h6>Green Dial Silver</h6>
+            <p>PKR 180,000</p>
+            <button class="btn btn-dark btn-sm"
+                data-bs-toggle="modal"
+                data-bs-target="#watchModal"
+                data-name="Green Dial Silver"
+                data-price="PKR 180,000"
+                data-img="./IMAGES/Green Dial Silver.jpg"
+                data-desc="Stainless steel case, elegant green dial, water resistant, 1 year warranty.">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="col">
+    <div class="card watch-card h-100">
+        <img src="./IMAGES/Blue Dial Chronograph.jpg" class="product-img" alt="Luxury Watch">
+        <div class="card-body text-center">
+            <h6>Blue Dial Chronograph</h6>
+            <p>PKR 155,000</p>
+            <button class="btn btn-dark btn-sm"
+                data-bs-toggle="modal"
+                data-bs-target="#watchModal"
+                data-name="Blue Dial Chronograph"
+                data-price="PKR 155,000"
+                data-img="./IMAGES/Blue Dial Chronograph.jpg"
+                data-desc="Premium blue dial, stainless steel case, water resistant, 1 year warranty.">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="col">
+    <div class="card watch-card h-100">
+        <img src="./IMAGES/Classic Rose Gold.jpg" class="product-img" alt="Luxury Watch">
+        <div class="card-body text-center">
+            <h6>Classic Rose Gold</h6>
+            <p>PKR 190,000</p>
+            <button class="btn btn-dark btn-sm"
+                data-bs-toggle="modal"
+                data-bs-target="#watchModal"
+                data-name="Classic Rose Gold"
+                data-price="PKR 190,000"
+                data-img="./IMAGES/Classic Rose Gold.jpg"
+                data-desc="Classic rose gold design, premium finish, water resistant, 1 year warranty.">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="col">
+    <div class="card watch-card h-100">
+        <img src="./IMAGES/Black & Gold.jpg" class="product-img" alt="Luxury Watch">
+        <div class="card-body text-center">
+            <h6>Black & Gold</h6>
+            <p>PKR 170,000</p>
+            <button class="btn btn-dark btn-sm"
+                data-bs-toggle="modal"
+                data-bs-target="#watchModal"
+                data-name="Black & Gold"
+                data-price="PKR 170,000"
+                data-img="./IMAGES/Black & Gold.jpg"
+                data-desc="Black and gold premium design, stainless steel case, 1 year warranty.">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="col">
+    <div class="card watch-card h-100">
+        <img src="./IMAGES/Mechanical Skeleton.jpg" class="product-img" alt="Luxury Watch">
+        <div class="card-body text-center">
+            <h6>Mechanical Skeleton</h6>
+            <p>PKR 140,000</p>
+            <button class="btn btn-dark btn-sm"
+                data-bs-toggle="modal"
+                data-bs-target="#watchModal"
+                data-name="Mechanical Skeleton"
+                data-price="PKR 140,000"
+                data-img="./IMAGES/Mechanical Skeleton.jpg"
+                data-desc="Mechanical skeleton design, premium stainless steel case, 1 year warranty.">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="col">
+    <div class="card watch-card h-100">
+        <img src="./IMAGES/Golden Classic.jpg" class="product-img" alt="Luxury Watch">
+        <div class="card-body text-center">
+            <h6>Golden Classic</h6>
+            <p>PKR 200,000</p>
+            <button class="btn btn-dark btn-sm"
+                data-bs-toggle="modal"
+                data-bs-target="#watchModal"
+                data-name="Golden Classic"
+                data-price="PKR 200,000"
+                data-img="./IMAGES/Golden Classic.jpg"
+                data-desc="Elegant golden classic design, premium finish, water resistant, 1 year warranty.">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+
+<!-- VINTAGES WATCHES -->
+   <section class="container mb-5" id="vintage">
+    <h2>Vintage Watches</h2>
+    <p>Classic Design. Lasting Charm.</p>
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3">
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/vintage-1.jpg" class="product-img" alt="Vintage Watch">
+                <div class="card-body text-center">
+                    <h6>Old Classic</h6>
+                    <p>PKR 35,000</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Old Classic"
+                        data-price="PKR 35,000"
+                        data-img="./IMAGES/vintage-1.jpg"
+                        data-desc="Classic vintage design, elegant finish, leather strap and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/vintage-2.jpg" class="product-img" alt="Vintage Watch">
+                <div class="card-body text-center">
+                    <h6>Brown Leather</h6>
+                    <p>PKR 42,000</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Brown Leather"
+                        data-price="PKR 42,000"
+                        data-img="./IMAGES/vintage-2.jpg"
+                        data-desc="Brown leather strap, classic dial, comfortable design and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/vintage-3.jpg" class="product-img" alt="Vintage Watch">
+                <div class="card-body text-center">
+                    <h6>Retro Gold</h6>
+                    <p>PKR 48,000</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Retro Gold"
+                        data-price="PKR 48,000"
+                        data-img="./IMAGES/vintage-3.jpg"
+                        data-desc="Retro golden design, premium finish and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="./IMAGES/vintage 4.jpg" class="product-img" alt="Vintage Watch">
+                <div class="card-body text-center">
+                    <h6>Heritage Watch</h6>
+                    <p>PKR 39,000</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Heritage Watch"
+                        data-price="PKR 39,000"
+                        data-img="./IMAGES/vintage 4.jpg"
+                        data-desc="Traditional heritage style, elegant dial and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/vinatge 5.jpg" class="product-img" alt="Vintage Watch">
+                <div class="card-body text-center">
+                    <h6>Classic Brown</h6>
+                    <p>PKR 45,000</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Classic Brown"
+                        data-price="PKR 45,000"
+                        data-img="./IMAGES/vinatge 5.jpg"
+                        data-desc="Classic brown vintage design, stylish look and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/vinatge 6.jpg" class="product-img" alt="Vintage Watch">
+                <div class="card-body text-center">
+                    <h6>Retro Silver</h6>
+                    <p>PKR 32,000</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Retro Silver"
+                        data-price="PKR 32,000"
+                        data-img="./IMAGES/vinatge 6.jpg"
+                        data-desc="Retro silver finish, classic dial and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/vinatge 7.jpg" class="product-img" alt="Vintage Watch">
+                <div class="card-body text-center">
+                    <h6>Golden Heritage</h6>
+                    <p>PKR 50,000</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Golden Heritage"
+                        data-price="PKR 50,000"
+                        data-img="./IMAGES/vinatge 7.jpg"
+                        data-desc="Golden heritage design, premium appearance and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/vinatge 8.jpg" class="product-img" alt="Vintage Watch">
+                <div class="card-body text-center">
+                    <h6>Leather Classic</h6>
+                    <p>PKR 37,000</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Leather Classic"
+                        data-price="PKR 37,000"
+                        data-img="./IMAGES/vinatge 8.jpg"
+                        data-desc="Classic leather strap, timeless design and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/vinatge 9.jpg" class="product-img" alt="Vintage Watch">
+                <div class="card-body text-center">
+                    <h6>Vintage Style</h6>
+                    <p>PKR 41,000</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Vintage Style"
+                        data-price="PKR 41,000"
+                        data-img="./IMAGES/vinatge 9.jpg"
+                        data-desc="Vintage inspired design, elegant finish and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/vintage_10.jpg" class="product-img" alt="Vintage Watch">
+                <div class="card-body text-center">
+                    <h6>Retro Edition</h6>
+                    <p>PKR 55,000</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Retro Edition"
+                        data-price="PKR 55,000"
+                        data-img="./IMAGES/vintage_10.jpg"
+                        data-desc="Premium retro edition, classic appearance and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SMART WATCHES -->
+<section class="container mb-5" id="smart">
+    <h2>Smart Watches</h2>
+    <p>Modern Features. Smart Living.</p>
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3">
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/smart-1.jpg" class="product-img" alt="Smart Watch">
+                <div class="card-body text-center">
+                    <h6>Smart Fit</h6>
+                    <p>PKR 12,999</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Smart Fit"
+                        data-price="PKR 12,999"
+                        data-img="./IMAGES/smart-1.jpg"
+                        data-desc="Modern smart watch with fitness tracking features and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/smart-2.jpg" class="product-img" alt="Smart Watch">
+                <div class="card-body text-center">
+                    <h6>Active Watch</h6>
+                    <p>PKR 15,999</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Active Watch"
+                        data-price="PKR 15,999"
+                        data-img="./IMAGES/smart-2.jpg"
+                        data-desc="Active smart watch with modern features and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/smart-3.jpg" class="product-img" alt="Smart Watch">
+                <div class="card-body text-center">
+                    <h6>Digital Pro</h6>
+                    <p>PKR 18,999</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Digital Pro"
+                        data-price="PKR 18,999"
+                        data-img="./IMAGES/smart-3.jpg"
+                        data-desc="Digital smart watch with a modern display and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/Gold Mesh Smartwatch.jpg" class="product-img" alt="Smart Watch">
+                <div class="card-body text-center">
+                    <h6>Gold Mesh Smartwatch</h6>
+                    <p>PKR 14,999</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Gold Mesh Smartwatch"
+                        data-price="PKR 14,999"
+                        data-img="./IMAGES/Gold Mesh Smartwatch.jpg"
+                        data-desc="Gold mesh design smart watch with modern features and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/Black & Gold Smartwatch.jpg" class="product-img" alt="Smart Watch">
+                <div class="card-body text-center">
+                    <h6>Black & Gold Smartwatch</h6>
+                    <p>PKR 16,999</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Black & Gold Smartwatch"
+                        data-price="PKR 16,999"
+                        data-img="./IMAGES/Black & Gold Smartwatch.jpg"
+                        data-desc="Black and gold smart watch with stylish design and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/Platinum Gold Smartwatch.jpg" class="product-img" alt="Smart Watch">
+                <div class="card-body text-center">
+                    <h6>Platinum Gold Smartwatch</h6>
+                    <p>PKR 19,999</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Platinum Gold Smartwatch"
+                        data-price="PKR 19,999"
+                        data-img="./IMAGES/Platinum Gold Smartwatch.jpg"
+                        data-desc="Platinum gold finish smart watch with modern features and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/Black Luxury Smartwatch.jpg" class="product-img" alt="Smart Watch">
+                <div class="card-body text-center">
+                    <h6>Black Luxury Smartwatch</h6>
+                    <p>PKR 13,999</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Black Luxury Smartwatch"
+                        data-price="PKR 13,999"
+                        data-img="./IMAGES/Black Luxury Smartwatch.jpg"
+                        data-desc="Black luxury smart watch with elegant design and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/Silver Gold Smartwatch.jpg" class="product-img" alt="Smart Watch">
+                <div class="card-body text-center">
+                    <h6>Silver Gold Smartwatch</h6>
+                    <p>PKR 17,999</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Silver Gold Smartwatch"
+                        data-price="PKR 17,999"
+                        data-img="./IMAGES/Silver Gold Smartwatch.jpg"
+                        data-desc="Silver and gold smart watch with premium finish and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/Sport Smartwatch.jpg" class="product-img" alt="Smart Watch">
+                <div class="card-body text-center">
+                    <h6>Sport Smartwatch</h6>
+                    <p>PKR 21,999</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Sport Smartwatch"
+                        data-price="PKR 21,999"
+                        data-img="./IMAGES/Sport Smartwatch.jpg"
+                        data-desc="Sport smart watch with active lifestyle features and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card watch-card h-100">
+                <img src="IMAGES/blue-dial-watch.jpg" class="product-img" alt="Smart Watch">
+                <div class="card-body text-center">
+                    <h6>Blue Dial Watch</h6>
+                    <p>PKR 24,999</p>
+                    <button class="btn btn-dark btn-sm"
+                        data-bs-toggle="modal" data-bs-target="#watchModal"
+                        data-name="Blue Dial Watch"
+                        data-price="PKR 24,999"
+                        data-img="./IMAGES/blue-dial-watch.jpg"
+                        data-desc="Blue dial smart watch with modern design and 1 year warranty.">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+ <!-- ALL WATCHES COLLECTION END  -->
+
+    <!-- FOOTER -->
+    <footer class="site-footer text-center">
+        <div class="container">
+            <h4>Alberto Watch Company</h4>
+            <p>Style • Quality • Trust</p>
+            <p>&copy; 2026 Alberto Watch Company</p>
+        </div>
+    </footer>
+       <!-- START: Bottom ticker -->
+<div class="bottom-ticker">
+    <span id="dateandtime"></span>
+</div>
+    <!-- END: Bottom ticker -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('watchModal').addEventListener('show.bs.modal', function (event) {
+            let button = event.relatedTarget;
+
+            document.getElementById('modalName').textContent = button.getAttribute('data-name');
+            document.getElementById('watchModalLabel').textContent = button.getAttribute('data-name');
+            document.getElementById('modalPrice').textContent = button.getAttribute('data-price');
+            document.getElementById('modalImg').src = button.getAttribute('data-img');
+            document.getElementById('modalDesc').textContent = button.getAttribute('data-desc');
+        });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+</html>

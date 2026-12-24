@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alberto Watch Company | Home</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital@0;1&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- HEADER START -->
+<nav class="navbar navbar-expand-lg main-nav sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="IMAGES/logo.jpg" alt="Alberto Logo" class="logo-img me-2">
+            <span class="brand-text">Alberto
+                <small>Watch Company</small>
+            </span>
+        </a>
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+        </a>
+        <!-- START: Visitor count -->
+        <span class="visitor-badge ms-auto me-2">Visitors: <span id="count">0</span></span>
+        <!-- END: Visitor count -->
+
+        <button class="navbar-toggler" ...>  
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="collection.html" data-bs-toggle="dropdown">Collection</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="collection.html#vintage">Vintage</a></li>
+                        <li><a class="dropdown-item" href="collection.html#luxury">Luxury</a></li>
+                        <li><a class="dropdown-item" href="collection.html#smart">Smart</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="products.html" data-bs-toggle="dropdown">Brands</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="products.html#rolex">Rolex</a></li>
+                        <li><a class="dropdown-item" href="products.html#tissot">Tissot</a></li>
+                        <li><a class="dropdown-item" href="products.html#zero">Zero Lifestyle</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="technology.html">Technology</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="support.html">Support</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#"><i class="bi bi-search"></i></a>
+                <a href="#"><i class="bi bi-cart3"></i><span class="cart-badge"></span></a>
+            </div>
+        </div>
+    </div>
+</nav>
+<!-- HEADER END -->
+<!-- HERO SLIDER START -->
+<div id="heroSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="2"></button>
+    </div>
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="IMAGES/hero-watch-1.jpg" class="d-block w-100 hero-img" alt="Luxury Watch">
+
+            <div class="carousel-caption">
+                <p class="hero-tag">TIMELESS ELEGANCE</p>
+                <h1>Alberto Watch Company</h1>
+                <p class="hero-sub">More Than a Watch — A Statement of Style</p>
+                <a href="./collection.html" class="btn btn-bronze">Shop Now &rarr;</a>
+            </div>
+        </div>
+        
+        <div class="carousel-item">
+            <img src="IMAGES/hero-watch-2.jpg" class="d-block w-100 hero-img" alt="Vintage Watch">
+
+            <div class="carousel-caption">
+                <p class="hero-tag">CLASSIC & VINTAGE</p>
+                <h1>Alberto Watch Company</h1>
+                <p class="hero-sub">Classic Design. Lasting Charm.</p>
+                <a href="./collection.html#vintage" class="btn btn-bronze">Shop Now &rarr;</a>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="IMAGES/hero-watch-3.jpg" class="d-block w-100 hero-img" alt="Smart Watch">
+
+            <div class="carousel-caption">
+                <p class="hero-tag">SMARTER LIVING</p>
+                <h1>Alberto Watch Company</h1>
+                <p class="hero-sub">Smarter Features. Healthier You.</p>
+                <a href="./collection.html#smart" class="btn btn-bronze">Shop Now &rarr;</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- HERO SLIDER END -->
+<!-- COLLECTION START -->
+<section class="py-5">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Collection</h2>
+        </div>
+        <p class="section-sub text-center">Explore Our Watch Categories</p>
+
+        <a href="collection.html#luxury" class="cat-banner" style="background-image: url('IMAGES/luxury-banner.jpg');">
+            <div class="cat-text">
+                <h3>Luxury Watches</h3>
+                <p>Premium Quality. Timeless Class.</p>
+                <span class="btn btn-bronze btn-sm">View Collection &rarr;</span>
+            </div>
+        </a>
+
+        <a href="collection.html#vintage" class="cat-banner" style="background-image: url('IMAGES/vintage-banner.jpg');">
+            <div class="cat-text">
+                <h3>Vintage Watches</h3>
+                <p>Classic Design. Lasting Charm.</p>
+                <span class="btn btn-bronze btn-sm">View Collection &rarr;</span>
+            </div>
+        </a>
+
+        <a href="collection.html#smart" class="cat-banner" style="background-image: url('IMAGES/smart-banner.jpg');">
+            <div class="cat-text">
+                <h3>Smart Watches</h3>
+                <p>Smarter Features. Healthier You.</p>
+                <span class="btn btn-bronze btn-sm">View Collection &rarr;</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+<!-- COLLECTION END -->
+<!-- BRANDS START -->
+<section class="pb-5">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Our Brands</h2>
+        </div>
+        <p class="section-sub text-center">Trusted Names. Exceptional Quality.</p>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-md-4">
+                <div class="brand-card">
+                    <div>
+                        <h3 class="brand-name">ROLEX</h3>
+                        <a href="products.html#rolex" class="brand-link">View Collection &rarr;</a>
+                        <p>Rolex Watch</p>
+                    </div>
+                    <img src="IMAGES/rolex-card.jpg" alt="Rolex Watch">
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="brand-card">
+                    <div>
+                        <h3 class="brand-name">TISSOT</h3>
+                        <a href="products.html#tissot" class="brand-link">View Collection &rarr;</a>
+                        <p>Tissot Watch</p>
+                    </div>
+                    <img src="IMAGES/tissot-card.jpg" alt="Tissot Watch">
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="brand-card">
+                    <div>
+                        <h3 class="brand-name zero">ZERO<small>LIFESTYLE</small></h3>
+                        <a href="products.html#zero" class="brand-link">View Collection &rarr;</a>
+                        <p>Zero Lifestyle Watch</p>
+                    </div>
+                    <img src="IMAGES/zero-card.jpg" alt="Zero Lifestyle Watch">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- BRANDS END -->
+
+
+<!-- TECHNOLOGY START -->
+<section class="pb-5" id="technology">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Technology</h2>
+        </div>
+        <p class="section-sub text-center">Crafted With Precision</p>
+
+        <div class="row g-4 text-center">
+
+            <div class="col-12 col-md-4">
+                <img src="./IMAGES/watch movement.jpg" class="img-fluid card-img-fixed mb-2" alt="Precision Movement">
+                <h5>Precision Movement</h5>
+                <p>Accurate quartz and automatic movements.</p>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <img src="./IMAGES/watch dial close up.jpg" class="img img-fluid card-img-fixed mb-2" alt="Sapphire Glass">
+                <h5>Sapphire Glass</h5>
+                <p>Scratch resistant glass for a clear dial.</p>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <img src="./IMAGES/smart watch heart rate.jpg" class="img-fluid card-img-fixed mb-2" alt="Smart Features">
+                <h5>Smart Features</h5>
+                <p>Heart rate, steps and notifications.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- TECHNOLOGY END -->
+
+<!-- FOOTER START -->
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="row gy-4">
+
+            <div class="col-12 col-md-3 d-flex align-items-center">
+                <img src="IMAGES/logo.jpg" alt="Alberto Logo" class="footer-logo me-2">
+                <div>
+                    <h4 class="mb-0">Alberto</h4>
+                    <h5 class="mb-1">Watch Company</h5>
+                    <small>Style • Quality • Trust</small>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <h6>Quick Links</h6>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                    <li><a href="products.html">Brands</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <h6>Follow Us</h6>
+                <div class="social">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-tiktok"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-3">
+                <h6>Contact Info</h6>
+                <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+92 300 1234567</p>
+                <p><i class="bi bi-geo-alt-fill me-2"></i>Karachi, Pakistan</p>
+            </div>
+
+        </div>
+
+        <hr>
+        <p class="text-center small mb-0">&copy; 2026 Alberto Watch Company. All Rights Reserved.</p>
+
+    </div>
+</footer>
+<!-- FOOTER END -->
+ <!-- START: Bottom ticker -->
+<div class="bottom-ticker">
+    <span id="dateandtime"></span>
+</div>
+<!-- END: Bottom ticker -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
+
