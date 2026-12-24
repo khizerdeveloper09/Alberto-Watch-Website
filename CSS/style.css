@@ -488,3 +488,15 @@ section.pb-5 {
 .section-sub {
     color: #806b59;
 }
+/* LOGO SIZE FIX */
+.navbar-brand img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* HOME PAGE LOGO FIX */
+.logo img {
+    max-width: 150px;
+    height: auto;
+}
