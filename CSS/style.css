@@ -1,4 +1,3 @@
-
 /* MOBILE */
 @media (max-width: 768px) {
   .hero-img {
@@ -171,14 +170,6 @@
     display: inline-block !important;
     position: relative;
 }
-
-/* LOGO START */
-.navbar-brand img {
-    width: 45px;
-    height: 45px;
-    object-fit: contain;
-}
-/* LOGO END */
 
 /* FOOTER LOGO SIZE START */
 .footer-logo {
@@ -488,15 +479,32 @@ section.pb-5 {
 .section-sub {
     color: #806b59;
 }
-/* LOGO SIZE FIX */
-.navbar-brand img {
+
+/* NAVBAR LOGO SIZE FIX */
+.main-nav .logo-img {
     width: 45px;
     height: 45px;
+    max-width: 45px;
     object-fit: contain;
+    display: block;
+    flex-shrink: 0;
 }
 
-/* HOME PAGE LOGO FIX */
-.logo img {
-    max-width: 150px;
-    height: auto;
+.main-nav {
+    min-height: 70px;
+}
+
+.main-nav .navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.brand-text {
+    font-size: 22px;
+    line-height: 1.2;
+}
+
+.brand-text small {
+    display: block;
+    font-size: 11px;
 }
