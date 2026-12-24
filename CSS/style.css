@@ -1,3 +1,4 @@
+
 /* MOBILE */
 @media (max-width: 768px) {
   .hero-img {
@@ -16,14 +17,11 @@
     font-size: 1.3rem;
   }
 
-  .brand-card img {
-    height: 100px;
-  }
-
   .section-heading {
     gap: 10px;
   }
 }
+
 /* COLLECTION IMAGES */
 .product-img {
   height: 170px;
@@ -32,25 +30,31 @@
   padding: 10px;
   background: white;
 }
+
 .watch-card {
   border: 1px solid #ecd3b8;
   border-radius: 8px;
   overflow: hidden;
 }
+
 .watch-card .card-body p {
   color: #9a5f33;
   font-weight: bold;
 }
 
-/* BRAND IMAGE FIX */
+/* BRAND AND COLLECTION CARDS */
 .brand-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     overflow: hidden;
+    min-height: 220px;
 }
 
 .brand-card img {
     width: 45%;
     max-width: 45%;
-    height: 200px;
+    height: 180px;
     object-fit: contain;
     display: block;
     flex-shrink: 0;
@@ -61,13 +65,21 @@
     min-width: 0;
 }
 
+/* MOBILE VIEW */
 @media (max-width: 767px) {
+    .brand-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
     .brand-card img {
         width: 100%;
         max-width: 100%;
-        height: 220px;
+        height: 200px;
+        object-fit: contain;
     }
 }
+
 /* NAVBAR */
 .navbar {
     background-color: #2B2B2B !important;
@@ -90,16 +102,19 @@
 .navbar .navbar-toggler-icon {
     filter: invert(1);
 }
+
 /* Technology pictures fit */
 .card-img-fixed {
     width: 100%;
     height: 250px;
     object-fit: cover;
 }
-/* Sab watches ke peechay aik jaisa background */
+
+/* watches background */
 .watch-card {
     background-color: #f1ede6;
 }
+
 .watch-card .product-img {
     width: 100%;
     height: 220px;
@@ -108,6 +123,7 @@
     background-color: #f1ede6;
     mix-blend-mode: multiply;
 }
+
 /* Visitor badge */
 .visitor-badge {
     background: #A9714B;
@@ -116,24 +132,8 @@
     border-radius: 20px;
     font-size: 14px;
 }
-/* Bottom ticker
-.bottom-ticker {
-    position:fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    background: #2B2B2B;
-    color: #E7DFD3;
-    text-align: center;
-    padding: 6px 0;
-    font-size: 14px;
-    z-index: 1000;
-}
 
-body {
-    padding-bottom: 40px;
-} */
- /* START: Bottom ticker (moving) */
+/* START: Bottom ticker (moving) */
 .bottom-ticker {
     position: fixed;
     bottom: 0;
@@ -144,8 +144,8 @@ body {
     padding: 6px 0;
     font-size: 14px;
     z-index: 1000;
-    overflow: hidden;      /* bahar nikalne wala text chhup jaye */
-    white-space: nowrap;   /* text ek hi line mein rahe */
+    overflow: hidden;
+    white-space: nowrap;
 }
 
 .bottom-ticker span {
@@ -154,10 +154,12 @@ body {
 }
 
 @keyframes moveTicker {
-    from { transform: translateX(-100%); }  /* shuru: left ke bahar */
-    to   { transform: translateX(100vw); }  /* end: right ke bahar */
+    from { transform: translateX(-100%); }
+    to   { transform: translateX(100vw); }
 }
+
 /* END: Bottom ticker (moving) */
+
 .nav-icons {
     display: flex !important;
     flex-direction: row !important;
@@ -169,6 +171,7 @@ body {
     display: inline-block !important;
     position: relative;
 }
+
 /* LOGO START */
 .navbar-brand img {
     width: 45px;
@@ -176,6 +179,7 @@ body {
     object-fit: contain;
 }
 /* LOGO END */
+
 /* FOOTER LOGO SIZE START */
 .footer-logo {
     width: 45px;
@@ -183,7 +187,8 @@ body {
     object-fit: contain;
     flex-shrink: 0;
 }
-/* FOOTER LOGO SIZE START */
+/* FOOTER LOGO SIZE END */
+
 /* Gallery Hero */
 .gallery-hero {
     background: linear-gradient(135deg, #231a15, #49301f);
@@ -420,4 +425,66 @@ body {
         font-size: 17px;
     }
 
+}
+
+/* COLLECTION, BRANDS AND TECHNOLOGY BACKGROUND */
+
+section.py-5 {
+    background-color: #f8f1e8;
+}
+
+section.pb-5 {
+    background-color: #fdf8f2;
+}
+
+/* COLLECTION BANNERS */
+.cat-banner {
+    border: 1px solid #e4cbb2;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 15px rgba(80, 50, 25, 0.10);
+    transition: 0.3s ease;
+}
+
+.cat-banner:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(80, 50, 25, 0.18);
+}
+
+/* BRAND CARDS */
+.brand-card {
+    background: linear-gradient(135deg, #fffaf4, #ecd9c4);
+    border: 1px solid #e2c7aa;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(80, 50, 25, 0.10);
+    transition: 0.3s ease;
+}
+
+.brand-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(80, 50, 25, 0.18);
+}
+
+/* TECHNOLOGY CARDS */
+#technology .col-12 {
+    background-color: #fffaf5;
+    border: 1px solid #ead8c5;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 5px 15px rgba(80, 50, 25, 0.08);
+}
+
+#technology img {
+    border-radius: 10px;
+}
+
+/* SECTION HEADINGS */
+.section-heading h2 {
+    color: #7d4a25;
+}
+
+.section-sub {
+    color: #806b59;
 }
